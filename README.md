@@ -1,11 +1,8 @@
-Here is the updated `Complaints Git Hub/README.md`. The only changes are the two image paths, which now point at the files in `Complaints Git Hub/images`.
-
-```markdown
 # CFPB Complaint Root-Cause Analysis (North Carolina, July 2026)
 
 Why do consumers complain about their banks? The CFPB's own categories, like "Managing an account," are too broad to say. In this project I used AI to read 172 written consumer complaints, label what actually went wrong, check those labels by hand, and analyze the results in Power BI.
 
-![CFPB categories vs. AI root causes](<images/CFPB Issue Vs AI Issue.png>)
+![CFPB categories vs. AI root causes](<Complaints Git Hub/images/CFPB Issue Vs AI Issue.png>)
 
 ## Key findings
 
@@ -14,7 +11,7 @@ Why do consumers complain about their banks? The CFPB's own categories, like "Ma
 - **Payment apps have different problems than banks.** At Cash App (Block), 43% of complaints were scam payments and 29% were frozen accounts.
 - **Bank of America gave monetary relief most often,** in 50% of its complaints. That rate is based on only 12 complaints.
 
-![Monetary relief by root cause and company](<images/Monetary Relief.png>)
+![Monetary relief by root cause and company](<Complaints Git Hub/images/Monetary Relief.png>)
 
 ## How I built it
 
@@ -73,4 +70,3 @@ The local model almost never used "Other" and rated 129 of 172 complaints as sev
 Power BI · Power Query · DAX · Python · Cursor · Claude · Ollama (Llama 3.1 8B)
 
 Data: [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/)
-```
