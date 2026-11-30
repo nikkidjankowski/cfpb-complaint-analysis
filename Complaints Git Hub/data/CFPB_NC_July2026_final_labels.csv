@@ -1,0 +1,173 @@
+Complaint ID,final_root_cause,severity,label_source,claude_label,ollama_label
+24172062,Scam payment,4,Claude + Ollama agreed,Scam payment,Scam payment
+24172578,Scam payment,3,Claude + Ollama agreed,Scam payment,Scam payment
+24177412,Unauthorized transaction,5,Nikki review (disagreement),Unauthorized transaction,Account frozen or closed
+24177718,Debt or credit not updated,3,Nikki review (disagreement),Debt or credit not updated,Fee or offer mismatch
+24182498,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24182945,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24183242,Account frozen or closed,2,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24185975,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24186582,Fee or offer mismatch,5,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24187653,Other,2,Claude + Ollama agreed,Other,Other
+24192620,Other,4,Nikki review (disagreement),Debt or credit not updated,Money not posted
+24192826,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24193922,Account frozen or closed,3,Nikki review (disagreement),Account frozen or closed,Scam payment
+24200263,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24203318,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24130941,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24131654,Account frozen or closed,4,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24134383,Dispute denied,4,Nikki review (disagreement),Unauthorized transaction,Merchant dispute denied
+24133762,Account frozen or closed,2,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24136841,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+24144318,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24146091,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24147785,Fee or offer mismatch,2,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24152685,Dispute denied,5,Nikki review (disagreement),Unauthorized transaction,Scam payment
+24151910,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24156258,Scam payment,4,Nikki review (disagreement),Unauthorized transaction,Scam payment
+24155753,Dispute denied,2,Nikki review (disagreement),Debt or credit not updated,Account frozen or closed
+24158538,Dispute denied,4,Nikki review (disagreement),Money not posted,Account frozen or closed
+24160011,Account frozen or closed,5,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24160860,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+24115907,Dispute denied,2,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+24117009,Dispute denied,3,Nikki review (disagreement),Merchant dispute denied,Fee or offer mismatch
+24121938,Other,3,Nikki review (disagreement),Other,Account frozen or closed
+24123664,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+24124251,Scam payment,4,Claude + Ollama agreed,Scam payment,Scam payment
+24125247,Fee or offer mismatch,5,Nikki review (disagreement),Other,Fee or offer mismatch
+24386212,Account frozen or closed,2,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24222374,Unauthorized transaction,5,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24224588,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23847005,Fee or offer mismatch,2,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24026496,Fee or offer mismatch,2,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24025779,Scam payment,3,Claude + Ollama agreed,Scam payment,Scam payment
+24029031,Scam payment,3,Claude + Ollama agreed,Scam payment,Scam payment
+23868123,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23879607,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23772669,Other,2,Nikki review (disagreement),Other,Unauthorized transaction
+23977967,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23980174,Fee or offer mismatch,2,Nikki review (disagreement),Fee or offer mismatch,Money not posted
+23982712,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+23984360,Scam payment,4,Claude + Ollama agreed,Scam payment,Scam payment
+23984586,Scam payment,4,Claude + Ollama agreed,Scam payment,Scam payment
+23985580,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23985883,Account frozen or closed,3,Nikki review (disagreement),Account frozen or closed,Unauthorized transaction
+23991031,Unauthorized transaction,5,Nikki review (disagreement),Merchant dispute denied,Unauthorized transaction
+23993845,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+23993844,Debt or credit not updated,3,Nikki review (disagreement),Debt or credit not updated,Unauthorized transaction
+23994674,Other,5,Nikki review (disagreement),Other,Fee or offer mismatch
+23996562,Scam payment,5,Claude + Ollama agreed,Scam payment,Scam payment
+23997245,Money not posted,2,Nikki review (disagreement),Merchant dispute denied,Scam payment
+23998389,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+23987884,Scam payment,5,Nikki review (disagreement),Account frozen or closed,Scam payment
+24001168,Fee or offer mismatch,5,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24017695,Dispute denied,4,Nikki review (disagreement),Unauthorized transaction,Scam payment
+23933661,Dispute denied,4,Nikki review (disagreement),Other,Account frozen or closed
+23934467,Account frozen or closed,5,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23935055,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23936715,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23892332,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+23940115,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23941201,Dispute denied,3,Nikki review (disagreement),Other,Fee or offer mismatch
+23942232,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23942613,Money not posted,2,Claude + Ollama agreed,Money not posted,Money not posted
+23943112,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23947870,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+23949574,Scam payment,2,Nikki review (disagreement),Scam payment,Fee or offer mismatch
+23949874,Dispute denied,3,Nikki review (disagreement),Unauthorized transaction,Account frozen or closed
+23954232,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23954751,Dispute denied,4,Nikki review (disagreement),Scam payment,Unauthorized transaction
+23957227,Fee or offer mismatch,2,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+23964819,Other,2,Nikki review (disagreement),Money not posted,Fee or offer mismatch
+23972453,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24737393,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+23834508,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23896517,Scam payment,3,Claude + Ollama agreed,Scam payment,Scam payment
+23896748,Other,2,Nikki review (disagreement),Other,Account frozen or closed
+23896909,Money not posted,5,Claude + Ollama agreed,Money not posted,Money not posted
+23889916,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23897333,Dispute denied,2,Nikki review (disagreement),Scam payment,Unauthorized transaction
+23819723,Account frozen or closed,3,Nikki review (disagreement),Account frozen or closed,Fee or offer mismatch
+23900695,Account frozen or closed,5,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23902052,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23902670,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23905992,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23907610,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23908930,Other,4,Nikki review (disagreement),Other,Account frozen or closed
+23909360,Debt or credit not updated,3,Claude + Ollama agreed,Debt or credit not updated,Debt or credit not updated
+23899806,Money not posted,2,Claude + Ollama agreed,Money not posted,Money not posted
+23916242,Other,5,Nikki review (disagreement),Debt or credit not updated,Money not posted
+23916839,Unauthorized transaction,5,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23918452,Account frozen or closed,4,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23919371,Other,3,Nikki review (disagreement),Other,Fee or offer mismatch
+23924404,Money not posted,4,Nikki review (disagreement),Other,Account frozen or closed
+23927698,Other,4,Nikki review (disagreement),Other,Debt or credit not updated
+23932090,Dispute denied,4,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+23881863,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+23882212,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23883720,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+23877862,Unauthorized transaction,3,Nikki review (disagreement),Unauthorized transaction,Merchant dispute denied
+23884207,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23884790,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+23884990,Scam payment,5,Claude + Ollama agreed,Scam payment,Scam payment
+23883108,Other,2,Nikki review (disagreement),Other,Account frozen or closed
+23886000,Account frozen or closed,2,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23886343,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+24475538,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24524870,Dispute denied,2,Nikki review (disagreement),Merchant dispute denied,Unauthorized transaction
+24525193,Unauthorized transaction,2,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24479087,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+23875358,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23875667,Debt or credit not updated,2,Claude + Ollama agreed,Debt or credit not updated,Debt or credit not updated
+24474563,Fee or offer mismatch,2,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24528662,Account frozen or closed,3,Nikki review (disagreement),Account frozen or closed,Merchant dispute denied
+23836446,Other,2,Nikki review (disagreement),Other,Fee or offer mismatch
+23837226,Scam payment,3,Claude + Ollama agreed,Scam payment,Scam payment
+23840346,Account frozen or closed,4,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23843006,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23844676,Debt or credit not updated,3,Claude + Ollama agreed,Debt or credit not updated,Debt or credit not updated
+23847935,Account frozen or closed,5,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23851979,Scam payment,3,Nikki review (disagreement),Scam payment,Unauthorized transaction
+23822381,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23848399,Debt or credit not updated,3,Claude + Ollama agreed,Debt or credit not updated,Debt or credit not updated
+24436920,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24466035,Money not posted,5,Claude + Ollama agreed,Money not posted,Money not posted
+23806095,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+23810863,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23813738,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23788358,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24294888,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24363888,Unauthorized transaction,5,Nikki review (disagreement),Debt or credit not updated,Unauthorized transaction
+24371563,Account frozen or closed,4,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24387702,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23749045,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23750472,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23752129,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23752614,Money not posted,4,Claude + Ollama agreed,Money not posted,Money not posted
+23763091,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23762724,Unauthorized transaction,3,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23770780,Scam payment,5,Claude + Ollama agreed,Scam payment,Scam payment
+23773486,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+23776332,Dispute denied,3,Nikki review (disagreement),Merchant dispute denied,Fee or offer mismatch
+23778088,Account frozen or closed,4,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23779143,Account frozen or closed,2,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+23779180,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+23788396,Debt or credit not updated,3,Claude + Ollama agreed,Debt or credit not updated,Debt or credit not updated
+24258727,Scam payment,3,Claude + Ollama agreed,Scam payment,Scam payment
+24277247,Unauthorized transaction,4,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24282499,Dispute denied,3,Nikki review (disagreement),Merchant dispute denied,Unauthorized transaction
+23744135,Account frozen or closed,3,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24240792,Unauthorized transaction,5,Claude + Ollama agreed,Unauthorized transaction,Unauthorized transaction
+24244559,Money not posted,5,Claude + Ollama agreed,Money not posted,Money not posted
+24678346,Debt or credit not updated,3,Nikki review (disagreement),Account frozen or closed,Money not posted
+24427629,Fee or offer mismatch,2,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24701834,Account frozen or closed,5,Claude + Ollama agreed,Account frozen or closed,Account frozen or closed
+24633026,Other,3,Nikki review (disagreement),Other,Money not posted
+24633772,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24639126,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+24536791,Fee or offer mismatch,3,Claude + Ollama agreed,Fee or offer mismatch,Fee or offer mismatch
+24610083,Dispute denied,3,Claude + Ollama agreed,Merchant dispute denied,Merchant dispute denied
+24520873,Money not posted,3,Claude + Ollama agreed,Money not posted,Money not posted
+24484195,Other,1,Nikki review (disagreement),Other,Money not posted
+24484957,Other,2,Nikki review (disagreement),Fee or offer mismatch,Account frozen or closed
+24234155,Debt or credit not updated,3,Claude + Ollama agreed,Debt or credit not updated,Debt or credit not updated
