@@ -2,7 +2,7 @@
 
 Why do consumers complain about their banks? The CFPB's own categories, like "Managing an account," are too broad to say. In this project I used AI to read 172 written consumer complaints, label what actually went wrong, check those labels by hand, and analyze the results in Power BI.
 
-![CFPB categories vs. AI root causes](images/cfpb-vs-ai.png)
+![CFPB categories vs. AI root causes](Complaints Git Hub/images/cfpb-vs-ai.png)
 
 ## Key findings
 
